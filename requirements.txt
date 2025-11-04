@@ -1,0 +1,9 @@
+pyTelegramBotAPI==4.14.0
+pillow==10.0.0
+pyautogui==0.9.54
+
+# Windows 可选依赖（推荐）
+mss==9.0.1
+pywin32==306
+
+# macOS 不需要额外依赖
